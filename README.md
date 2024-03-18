@@ -52,7 +52,7 @@
 ### OS
 [![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=windows&logoColor=blue)](https://www.microsoft.com/en-us/windows)
 [![Debian](https://img.shields.io/badge/Debian-black?style=for-the-badge&logo=debian&logoColor=red)](https://www.debian.org/index.id.html)
-[![Manjaro](https://img.shields.io/badge/Manajaro-black?style=for-the-badge&logo=manjaro)](https://manjaro.org)
+[![Manjaro](https://img.shields.io/badge/Manjaro-black?style=for-the-badge&logo=manjaro)](https://manjaro.org)
 
 <details>
   <p align="center">
