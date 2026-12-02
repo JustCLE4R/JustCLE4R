@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">Dimas Yudistira: full-stack developer, backend-first</title>
+  <desc id="d">Software, systems, and the problems between them. A route from where something happens to where someone can act on it.</desc>
+  <style>
+  .sans { font-family: 'Schibsted Grotesk', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .ink { fill: #ecede7; } .ink2 { fill: #c4c7bd; } .muted { fill: #9a9e94; } .sig { fill: #ff8e5e; }
+  .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: travel var(--dur) cubic-bezier(.45,0,.55,1) infinite; }
+  @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 6% { opacity: 1; } 94% { opacity: 1; } 100% { transform: translateX(var(--dist)); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; } .pulse { display: none; } }
+</style>
+  <rect width="1000" height="340" rx="14" fill="#0f110f"/>
+  <rect x=".5" y=".5" width="999" height="339" rx="14" fill="none" stroke="#2b2f2a"/>
+
+  <g class="rise" style="animation-delay:.05s">
+    <text x="70" y="62" class="mono muted" font-size="13" letter-spacing=".08em">(00)  JUSTCLE4R · INDONESIA</text>
+    <text x="930" y="62" text-anchor="end" class="mono muted" font-size="13" letter-spacing=".08em">YUDISTIRA.DEV</text>
+    <line x1="70" y1="78" x2="930" y2="78" stroke="#ecede7" stroke-width="1.5"/>
+  </g>
+  <g class="rise" style="animation-delay:.2s">
+    <text x="66" y="150" class="sans ink" font-size="64" font-weight="700" letter-spacing="-2.6">Dimas Yudistira</text>
+  </g>
+  <g class="rise" style="animation-delay:.35s">
+    <text x="70" y="186" class="sans ink2" font-size="21">Full-stack developer, backend-first. <tspan class="sig" font-weight="600">Software, systems, and the problems between them.</tspan></text>
+  </g>
+  <g class="rise" style="animation-delay:.55s">
+    
+  <line x1="70" y1="258" x2="930" y2="258" stroke="#ecede7" stroke-width="2"/>
+  <g style="--dist:860px; --dur:5.5s">
+    <g class="pulse">
+      <circle cx="70" cy="258" r="11" fill="#ff6a2e" opacity=".18"/>
+      <circle cx="70" cy="258" r="4.5" fill="#ff6a2e"/>
+    </g>
+  </g>
+    <circle cx="70" cy="258" r="7" fill="#0f110f" stroke="#ecede7" stroke-width="2"/>
+      <text x="63" y="288" text-anchor="start" class="sans ink" font-size="15" font-weight="600">Something happens</text>
+      <text x="63" y="307" text-anchor="start" class="mono muted" font-size="12">sensors · logs · forms</text><circle cx="285" cy="258" r="7" fill="#ff6a2e" stroke="#ff6a2e" stroke-width="2"/>
+      <text x="285" y="288" text-anchor="middle" class="sans ink" font-size="15" font-weight="600">Captured</text>
+      <text x="285" y="307" text-anchor="middle" class="mono muted" font-size="12">firmware · watchers</text><circle cx="500" cy="258" r="7" fill="#ff6a2e" stroke="#ff6a2e" stroke-width="2"/>
+      <text x="500" y="288" text-anchor="middle" class="sans ink" font-size="15" font-weight="600">Made sense of</text>
+      <text x="500" y="307" text-anchor="middle" class="mono muted" font-size="12">APIs · rules · queues</text><circle cx="715" cy="258" r="7" fill="#ff6a2e" stroke="#ff6a2e" stroke-width="2"/>
+      <text x="715" y="288" text-anchor="middle" class="sans ink" font-size="15" font-weight="600">Shown</text>
+      <text x="715" y="307" text-anchor="middle" class="mono muted" font-size="12">dashboards · alerts</text><circle cx="930" cy="258" r="7" fill="#0f110f" stroke="#ecede7" stroke-width="2"/>
+      <text x="937" y="288" text-anchor="end" class="sans ink" font-size="15" font-weight="600">Someone acts</text>
+      <text x="937" y="307" text-anchor="end" class="mono muted" font-size="12">people · decisions</text>
+  </g>
+</svg>

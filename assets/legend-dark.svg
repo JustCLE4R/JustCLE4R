@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Legend: filled dot built by me, half-filled built with a collaborator, hollow is hardware, services and tools it connects to">
+  <style>
+  .sans { font-family: 'Schibsted Grotesk', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .ink { fill: #ecede7; } .ink2 { fill: #c4c7bd; } .muted { fill: #9a9e94; } .sig { fill: #ff8e5e; }
+  .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .pulse { animation: travel var(--dur) cubic-bezier(.45,0,.55,1) infinite; }
+  @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 6% { opacity: 1; } 94% { opacity: 1; } 100% { transform: translateX(var(--dist)); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; } .pulse { display: none; } }
+</style><circle cx="24" cy="22" r="6" fill="#ff6a2e" stroke="#ff6a2e" stroke-width="2"/><text x="40" y="27" class="mono muted" font-size="13">Built by me</text><circle cx="154.35" cy="22" r="6" fill="#0f110f" stroke="#ff6a2e" stroke-width="2"/><path d="M 154.35 16 A 6 6 0 0 0 154.35 28 Z" fill="#ff6a2e"/><text x="170.35" y="27" class="mono muted" font-size="13">Built with a collaborator</text><circle cx="394.6" cy="22" r="6" fill="#0f110f" stroke="#ecede7" stroke-width="2"/><text x="410.6" y="27" class="mono muted" font-size="13">Hardware, services and tools it connects to</text></svg>
